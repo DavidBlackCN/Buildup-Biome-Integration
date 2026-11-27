@@ -24,4 +24,4 @@
 
 使用 JDK 25，在 Windows 运行 `.\gradlew.bat build`，在 Linux 或 macOS 运行 `./gradlew build`。产物位于 `build/libs/`。
 
-[更新记录](UPDATE_NOTES.md) · [CC0 1.0](LICENSE)
+[更新记录](UPDATE_NOTES.md) · [MIT](LICENSE)

@@ -7,7 +7,7 @@
 	"authors": [
 		"DavidBlackCN"
 	],
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/buildup-biome-integration/icon.png",
 	"environment": "*",
 	"entrypoints": {
