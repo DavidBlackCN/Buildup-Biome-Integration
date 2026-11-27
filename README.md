@@ -20,6 +20,22 @@
 
 复现 Buildup 的生成配置时，将 CliffTree 的 `sky_biomes` 和 WWOO 的 `removeOres` 设为 `false`。在 Streams Reflowing 中启用 `generateStreams` 和 `generateLakes`，设 `bankFeatures=2`，并将 `allWaterBanks`、`allWaterFlora`、`underwaterFlora`、`rebiomeStreams`、`rebiomeLakes` 设为 `0`。
 
+## 游戏实景
+
+以下画面来自种子 `20261118`，使用上面的依赖和生成配置。
+
+**Glacier Valley** 的蓝冰和浅蓝陶瓦，与 Terralith 的山脊相接。
+
+![冰川谷的蓝冰和陶瓦地层，两侧是雪山](.github/images/glacier-valley.png)
+
+**Sulfur Crags** 的黄色和橙色陶瓦沿着峭壁形成条带，硫磺尖柱分布在山顶。
+
+![硫磺峭壁的黄橙色地层和硫磺尖柱](.github/images/sulfur-crags.png)
+
+**Bog** 的浅水和泥地，紧邻 Terralith 的森林高地和雪地针叶林。
+
+![沼泽浅水、森林高地和雪地针叶林交界](.github/images/bog.png)
+
 ## 构建
 
 使用 JDK 25，在 Windows 运行 `.\gradlew.bat build`，在 Linux 或 macOS 运行 `./gradlew build`。产物位于 `build/libs/`。
