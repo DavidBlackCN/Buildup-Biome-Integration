@@ -1,0 +1,23 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "priority": 1004,
+  "targets": [
+    "minecraft:river"
+  ],
+  "replacement": "clifftree:dusty_river",
+  "parameters": {
+    "temperature": [
+      0.18,
+      0.65
+    ],
+    "humidity": [
+      -1.2,
+      -0.12
+    ],
+    "minecraft:y": [
+      48,
+      112
+    ]
+  }
+}

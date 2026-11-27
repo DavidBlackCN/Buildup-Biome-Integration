@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:spring_feature",
+  "state": {
+    "id": "minecraft:water",
+    "properties": {
+      "falling": "true"
+    }
+  },
+  "valid_blocks": "#buildup-biome-integration:natural_water_spring_hosts"
+}

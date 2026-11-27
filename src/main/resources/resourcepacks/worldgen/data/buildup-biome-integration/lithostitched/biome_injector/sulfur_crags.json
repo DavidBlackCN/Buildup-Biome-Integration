@@ -1,0 +1,35 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "priority": 1003,
+  "targets": [
+    "minecraft:badlands",
+    "minecraft:eroded_badlands",
+    "minecraft:savanna_plateau",
+    "minecraft:stony_peaks",
+    "minecraft:desert"
+  ],
+  "replacement": "clifftree:sulfur_crags",
+  "parameters": {
+    "temperature": [
+      0.35,
+      1.25
+    ],
+    "continentalness": [
+      0.25,
+      1.25
+    ],
+    "erosion": [
+      -0.8,
+      0.12
+    ],
+    "depth": [
+      -0.15,
+      0.22
+    ],
+    "minecraft:y": [
+      72,
+      188
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "priority": 1006,
+  "targets": [
+    "minecraft:snowy_taiga",
+    "minecraft:taiga",
+    "minecraft:swamp",
+    "minecraft:snowy_plains"
+  ],
+  "replacement": "clifftree:bog",
+  "parameters": {
+    "temperature": [
+      -1.2,
+      -0.42
+    ],
+    "humidity": [
+      0.15,
+      1.2
+    ],
+    "erosion": [
+      0.12,
+      1.1
+    ],
+    "depth": [
+      -0.15,
+      0.2
+    ],
+    "minecraft:y": [
+      54,
+      110
+    ]
+  }
+}

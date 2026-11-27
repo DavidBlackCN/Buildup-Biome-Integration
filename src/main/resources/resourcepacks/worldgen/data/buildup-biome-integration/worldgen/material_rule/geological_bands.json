@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:condition",
+  "if_true": {
+    "type": "minecraft:biome",
+    "biome_is": [
+      "clifftree:glacier_valley",
+      "clifftree:sulfur_crags"
+    ]
+  },
+  "then_run": "clifftree:overworld/banded"
+}

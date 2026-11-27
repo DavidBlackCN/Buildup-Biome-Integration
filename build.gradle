@@ -1,0 +1,89 @@
+plugins {
+	id 'net.fabricmc.fabric-loom' version "${loom_version}"
+	id 'maven-publish'
+}
+
+repositories {
+	exclusiveContent {
+		forRepository {
+			maven {
+				name = "Modrinth"
+				url = "https://api.modrinth.com/maven"
+			}
+		}
+		filter {
+			includeGroup("maven.modrinth")
+		}
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	// Modrinth version IDs pin the audited Fabric 26.3 files for Loom runs.
+	runtimeOnly("maven.modrinth:8oi3bsk5:aGE3hYAA") { transitive = false } // Terralith
+	runtimeOnly("maven.modrinth:lWDHr9jE:tRBGDcCT") { transitive = false } // Tectonic
+	runtimeOnly("maven.modrinth:59ypHk8x:hI75vR1l") { transitive = false } // CliffTree
+	runtimeOnly("maven.modrinth:oLS8HdJ1:NGBAwGh3") { transitive = false } // Streams Reflowing
+	runtimeOnly("maven.modrinth:II7t6llZ:23VeM3qz") { transitive = false } // WWOO
+	runtimeOnly("maven.modrinth:XaDC71GB:pZgI6b2t") { transitive = false } // Lithostitched
+	runtimeOnly("maven.modrinth:cl223EMc:rWxmPrGC") { transitive = false } // Cristel Lib
+	runtimeOnly("maven.modrinth:9s6osm5g:fg2uyxOW") { transitive = false } // Cloth Config
+}
+
+processResources {
+	def metadata = [
+		version: project.version,
+		minecraft: project.minecraft_version,
+		loader: project.loader_version,
+		fabric_api: project.fabric_api_version,
+		lithostitched: project.lithostitched_version,
+		terralith: project.terralith_version,
+		tectonic: project.tectonic_version,
+		clifftree: project.clifftree_version,
+		streams_reflowing: project.streams_reflowing_version,
+		wwoo: project.wwoo_version
+	]
+	inputs.properties metadata
+
+	filesMatching("fabric.mod.json") {
+		expand metadata
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 25
+}
+
+java {
+	withSourcesJar()
+	toolchain.languageVersion = JavaLanguageVersion.of(25)
+}
+
+jar {
+	def projectName = project.name
+	inputs.property "projectName", projectName
+
+	from("LICENSE") {
+		rename { "${it}_$projectName"}
+	}
+}
+
+// configure the maven publication
+publishing {
+	publications {
+		create("mavenJava", MavenPublication) {
+			from components.java
+		}
+	}
+
+	// See https://docs.gradle.org/current/userguide/publishing_maven.html for information on how to set up publishing.
+	repositories {
+		// Add repositories to publish to here.
+		// Notice: This block does NOT have the same function as the block in the top level.
+		// The repositories here will be used for publishing your artifact, not for
+		// retrieving dependencies.
+	}
+}

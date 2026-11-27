@@ -1,0 +1,9 @@
+{
+  "type": "lithostitched:set_material_rule",
+  "target_rules": [
+    "minecraft:overworld/biome_surface",
+    "minecraft:overworld/under_biome_surface"
+  ],
+  "material_rule": "buildup-biome-integration:geological_bands",
+  "injection_type": "prepend"
+}

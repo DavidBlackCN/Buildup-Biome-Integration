@@ -1,0 +1,35 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "priority": 1001,
+  "targets": [
+    "minecraft:frozen_peaks",
+    "minecraft:jagged_peaks",
+    "minecraft:snowy_slopes",
+    "minecraft:snowy_plains",
+    "minecraft:grove"
+  ],
+  "replacement": "clifftree:glacier_valley",
+  "parameters": {
+    "temperature": [
+      -1.2,
+      -0.45
+    ],
+    "continentalness": [
+      0.05,
+      1.25
+    ],
+    "erosion": [
+      -1.2,
+      -0.15
+    ],
+    "depth": [
+      -0.25,
+      0.19
+    ],
+    "minecraft:y": [
+      86,
+      210
+    ]
+  }
+}

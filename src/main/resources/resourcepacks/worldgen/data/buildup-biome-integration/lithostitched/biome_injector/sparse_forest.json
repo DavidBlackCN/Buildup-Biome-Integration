@@ -1,0 +1,38 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "priority": 1000,
+  "targets": [
+    "minecraft:plains",
+    "minecraft:forest",
+    "minecraft:birch_forest",
+    "minecraft:windswept_forest"
+  ],
+  "replacement": "clifftree:sparse_forest",
+  "parameters": {
+    "temperature": [
+      -0.35,
+      0.45
+    ],
+    "humidity": [
+      -0.35,
+      0.1
+    ],
+    "continentalness": [
+      -0.22,
+      0.52
+    ],
+    "erosion": [
+      -0.22,
+      0.57
+    ],
+    "depth": [
+      -0.12,
+      0.2
+    ],
+    "minecraft:y": [
+      56,
+      152
+    ]
+  }
+}

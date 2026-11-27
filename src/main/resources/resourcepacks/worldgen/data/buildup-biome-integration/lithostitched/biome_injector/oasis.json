@@ -1,0 +1,43 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "priority": 1002,
+  "targets": [
+    "minecraft:desert",
+    "minecraft:savanna",
+    "minecraft:badlands",
+    "minecraft:wooded_badlands",
+    "minecraft:savanna_plateau"
+  ],
+  "replacement": "clifftree:oasis",
+  "parameters": {
+    "temperature": [
+      0.35,
+      1.25
+    ],
+    "humidity": [
+      -0.85,
+      -0.2
+    ],
+    "continentalness": [
+      -0.23,
+      0.46
+    ],
+    "erosion": [
+      -0.1,
+      0.65
+    ],
+    "weirdness": [
+      -0.7,
+      0.7
+    ],
+    "depth": [
+      -0.2,
+      0.24
+    ],
+    "minecraft:y": [
+      48,
+      132
+    ]
+  }
+}

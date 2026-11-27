@@ -1,0 +1,33 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "priority": 1005,
+  "targets": [
+    "minecraft:lush_caves",
+    "minecraft:dripstone_caves",
+    "terralith:cave/deep_caves"
+  ],
+  "replacement": "clifftree:mushroom_caves",
+  "parameters": {
+    "humidity": [
+      0.2,
+      1.2
+    ],
+    "continentalness": [
+      -0.35,
+      0.28
+    ],
+    "erosion": [
+      0.22,
+      0.56
+    ],
+    "depth": [
+      0.28,
+      1.1
+    ],
+    "minecraft:y": [
+      -55,
+      35
+    ]
+  }
+}
