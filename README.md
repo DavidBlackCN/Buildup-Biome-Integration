@@ -14,15 +14,17 @@
 | Lithostitched | 2.0.6 |
 | Terralith | 2.6.5+26.3 |
 | Tectonic | 3.0.32 |
-| CliffTree | 4.0.2 |
+| CliffTree | 4.0.3 |
 | Streams Reflowing | 2.17.5 |
 | William Wythers' Overhauled Overworld | 3.0.1 Beta |
+
+从 CliffTree 4.0.2 升级时，Cristel Lib 会备份并重建 `config/cristellib/clifftree/` 下的结构配置。若改过结构开关或间距，从 `*-had-error.json5` 把自定义值合并到新文件，保留新增的结构集条目，再重启游戏或服务器。
 
 复现 Buildup 的生成配置时，将 CliffTree 的 `sky_biomes` 和 WWOO 的 `removeOres` 设为 `false`。在 Streams Reflowing 中启用 `generateStreams` 和 `generateLakes`，设 `bankFeatures=2`，并将 `allWaterBanks`、`allWaterFlora`、`underwaterFlora`、`rebiomeStreams`、`rebiomeLakes` 设为 `0`。
 
 ## 游戏实景
 
-以下画面来自种子 `20261118`，使用上面的依赖和生成配置。
+以下画面使用 Buildup 生成配置拍摄，种子为 `20261118`，拍摄时使用 CliffTree 4.0.2。
 
 **Glacier Valley** 的蓝冰和浅蓝陶瓦，与 Terralith 的山脊相接。
 

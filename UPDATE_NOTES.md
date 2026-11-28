@@ -6,3 +6,4 @@
 - ⬆️ chore(deps): require CliffTree 4.0.2 on Minecraft 26.3 Fabric
 - 👷 ci(build): build and upload the Fabric 26.3 JARs in GitHub Actions
 - 📄 chore(license): adopt the MIT License for Buildup Biome Integration
+- ⬆️ chore(deps): require CliffTree 4.0.3 on Minecraft 26.3 Fabric

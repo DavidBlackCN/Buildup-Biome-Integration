@@ -25,7 +25,7 @@ dependencies {
 	// Modrinth version IDs pin the audited Fabric 26.3 files for Loom runs.
 	runtimeOnly("maven.modrinth:8oi3bsk5:aGE3hYAA") { transitive = false } // Terralith
 	runtimeOnly("maven.modrinth:lWDHr9jE:tRBGDcCT") { transitive = false } // Tectonic
-	runtimeOnly("maven.modrinth:59ypHk8x:hI75vR1l") { transitive = false } // CliffTree
+	runtimeOnly("maven.modrinth:59ypHk8x:9fkOfcYE") { transitive = false } // CliffTree
 	runtimeOnly("maven.modrinth:oLS8HdJ1:NGBAwGh3") { transitive = false } // Streams Reflowing
 	runtimeOnly("maven.modrinth:II7t6llZ:23VeM3qz") { transitive = false } // WWOO
 	runtimeOnly("maven.modrinth:XaDC71GB:pZgI6b2t") { transitive = false } // Lithostitched
