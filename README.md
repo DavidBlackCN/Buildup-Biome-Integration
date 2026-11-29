@@ -20,6 +20,8 @@
 
 从 CliffTree 4.0.2 升级时，Cristel Lib 会备份并重建 `config/cristellib/clifftree/` 下的结构配置。若改过结构开关或间距，从 `*-had-error.json5` 把自定义值合并到新文件，保留新增的结构集条目，再重启游戏或服务器。
 
+使用默认配置时，斑驳森林保留原有岸材，避免 Streams Reflowing 重铺稻田浅水边的草地后留下悬空甘蔗。溪流和湖泊仍按 Streams 的设置生成。若希望其他群系也保留原生水域的岸材，可在 `config/streamsreflowing.properties` 中设 `allWaterBanks=0`，只给 Streams 自建水域铺岸。
+
 复现 Buildup 的生成配置时，将 CliffTree 的 `sky_biomes` 和 WWOO 的 `removeOres` 设为 `false`。在 Streams Reflowing 中启用 `generateStreams` 和 `generateLakes`，设 `bankFeatures=2`，并将 `allWaterBanks`、`allWaterFlora`、`underwaterFlora`、`rebiomeStreams`、`rebiomeLakes` 设为 `0`。
 
 ## 游戏实景

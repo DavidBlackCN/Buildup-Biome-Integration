@@ -7,3 +7,5 @@
 - 👷 ci(build): build and upload the Fabric 26.3 JARs in GitHub Actions
 - 📄 chore(license): adopt the MIT License for Buildup Biome Integration
 - ⬆️ chore(deps): require CliffTree 4.0.3 on Minecraft 26.3 Fabric
+- 🐛 fix(worldgen): preserve Dappled Forest banks and prevent floating sugar cane caused by Streams Reflowing bank repainting
+- 🐛 fix(worldgen): smooth Glacier Valley boundaries where CliffTree's sky biome depth interrupted the snow-covered slopes
